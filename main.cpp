@@ -13,6 +13,7 @@ int main() {
     cin >> a >> op >> b;
     if (op == '+') cout << add(a, b) << endl;
     else if (op == '-') cout << subtract(a, b) << endl;
+    else if (op == '/' && b == 0) cout << "Division by zero" << endl;
     else if (op == '/') cout << divide(a, b) << endl;
     else cout << "Unknown operation" << endl;
     return 0;
